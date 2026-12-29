@@ -1,0 +1,837 @@
+{
+ "items": [
+  {
+   "id": "avatar_01",
+   "name": "Kiss",
+   "type": "Avatar",
+   "rarity": "Legendary",
+   "url": "avatars/avatar%20SUB_KISS.png"
+  },
+  {
+   "id": "avatar_02",
+   "name": "Mike in a Helmet",
+   "type": "Avatar",
+   "rarity": "Legendary",
+   "url": "avatars/avatar%20SUB_MIKE.png"
+  },
+  {
+   "id": "avatar_03",
+   "name": "Charlie on the Chase",
+   "type": "Avatar",
+   "rarity": "Legendary",
+   "url": "avatars/avatar_SUB_CHARLIE.png"
+  },
+  {
+   "id": "avatar_04",
+   "name": "Winter Villains",
+   "type": "Avatar",
+   "rarity": "Legendary",
+   "url": "avatars/avatar_sub_dic26.png"
+  },
+  {
+   "id": "avatar_05",
+   "name": "Logan the Tramp",
+   "type": "Avatar",
+   "rarity": "Epic",
+   "url": "avatars/HDL_Epic_LoganTheTramp.png"
+  },
+  {
+   "id": "avatar_06",
+   "name": "Magnetic Bug",
+   "type": "Avatar",
+   "rarity": "Common",
+   "url": "avatars/HDL_Normal_MagneticBug.png"
+  },
+  {
+   "id": "avatar_07",
+   "name": "Sleepy Girl",
+   "type": "Avatar",
+   "rarity": "Common",
+   "url": "avatars/HDL_Normal_SleepyGirl.png"
+  },
+  {
+   "id": "avatar_08",
+   "name": "Wooden Horse",
+   "type": "Avatar",
+   "rarity": "Common",
+   "url": "avatars/HDL_Normal_WoodenHorse.png"
+  },
+  {
+   "id": "avatar_09",
+   "name": "Chubby Rod",
+   "type": "Avatar",
+   "rarity": "Rare",
+   "url": "avatars/HDL_Special_ChubbyRod.png"
+  },
+  {
+   "id": "avatar_10",
+   "name": "Pinky Girl Scout",
+   "type": "Avatar",
+   "rarity": "Rare",
+   "url": "avatars/HDL_Special_PinkyGirlScout.png"
+  },
+  {
+   "id": "avatar_11",
+   "name": "Epic Charlie",
+   "type": "Avatar",
+   "rarity": "Epic",
+   "url": "avatars/HVC_Epic_Charlie.png"
+  },
+  {
+   "id": "avatar_12",
+   "name": "Joseph",
+   "type": "Avatar",
+   "rarity": "Common",
+   "url": "avatars/HVC_Joseph.png"
+  },
+  {
+   "id": "avatar_13",
+   "name": "Sad Mike",
+   "type": "Avatar",
+   "rarity": "Common",
+   "url": "avatars/HVC_Normal_MikeSAD.png"
+  },
+  {
+   "id": "avatar_14",
+   "name": "Murray",
+   "type": "Avatar",
+   "rarity": "Common",
+   "url": "avatars/HVC_Normal_Murray.png"
+  },
+  {
+   "id": "avatar_15",
+   "name": "Fartonator",
+   "type": "Avatar",
+   "rarity": "Rare",
+   "url": "avatars/HVC_Special_Fartonator.png"
+  },
+  {
+   "id": "avatar_16",
+   "name": "Special Joseph",
+   "type": "Avatar",
+   "rarity": "Rare",
+   "url": "avatars/HVC_Special_Joseph.png"
+  },
+  {
+   "id": "avatar_17",
+   "name": "Bucket Head",
+   "type": "Avatar",
+   "rarity": "Common",
+   "url": "avatars/IS1_AV_BASE_CUBO.png"
+  },
+  {
+   "id": "avatar_18",
+   "name": "Charlie",
+   "type": "Avatar",
+   "rarity": "Common",
+   "url": "avatars/IS1_AV_COM_CHARLIE.png"
+  },
+  {
+   "id": "avatar_19",
+   "name": "J",
+   "type": "Avatar",
+   "rarity": "Common",
+   "url": "avatars/IS1_AV_COM_J.png"
+  },
+  {
+   "id": "avatar_20",
+   "name": "Rod",
+   "type": "Avatar",
+   "rarity": "Common",
+   "url": "avatars/IS1_AV_COM_ROD.png"
+  },
+  {
+   "id": "avatar_21",
+   "name": "Epic Rod",
+   "type": "Avatar",
+   "rarity": "Epic",
+   "url": "avatars/IS1_AV_EPIC_ROD.png"
+  },
+  {
+   "id": "avatar_22",
+   "name": "Santa J",
+   "type": "Avatar",
+   "rarity": "Rare",
+   "url": "avatars/IS1_AV_ESP_J.png"
+  },
+  {
+   "id": "avatar_23",
+   "name": "Frosty Rod",
+   "type": "Avatar",
+   "rarity": "Rare",
+   "url": "avatars/IS1_AV_ESP_ROD.png"
+  },
+  {
+   "id": "avatar_24",
+   "name": "80s J",
+   "type": "Avatar",
+   "rarity": "Common",
+   "url": "avatars/IS1_AV_GRATUITO_J_80s.png"
+  },
+  {
+   "id": "avatar_25",
+   "name": "Hacker J",
+   "type": "Avatar",
+   "rarity": "Common",
+   "url": "avatars/IS1_AV_GRATUITO_J_hacker.png"
+  },
+  {
+   "id": "avatar_26",
+   "name": "Lis",
+   "type": "Avatar",
+   "rarity": "Common",
+   "url": "avatars/IS2_AV_COM_LIS.png"
+  },
+  {
+   "id": "avatar_27",
+   "name": "Mike",
+   "type": "Avatar",
+   "rarity": "Common",
+   "url": "avatars/IS2_AV_COM_MIKE.png"
+  },
+  {
+   "id": "avatar_28",
+   "name": "Cracked Rod",
+   "type": "Avatar",
+   "rarity": "Common",
+   "url": "avatars/IS2_AV_COM_ROD.png"
+  },
+  {
+   "id": "avatar_29",
+   "name": "King Charlie",
+   "type": "Avatar",
+   "rarity": "Epic",
+   "url": "avatars/IS2_AV_EPIC_KING%20CHARLIE.png"
+  },
+  {
+   "id": "avatar_30",
+   "name": "Elf Lis",
+   "type": "Avatar",
+   "rarity": "Rare",
+   "url": "avatars/IS2_AV_ESP_LIS.png"
+  },
+  {
+   "id": "avatar_31",
+   "name": "Christmas Mike",
+   "type": "Avatar",
+   "rarity": "Rare",
+   "url": "avatars/IS2_AV_ESP_MIKE.png"
+  },
+  {
+   "id": "avatar_32",
+   "name": "Chubby J",
+   "type": "Avatar",
+   "rarity": "Common",
+   "url": "avatars/IS3_AV_COM_J_FAT.png"
+  },
+  {
+   "id": "avatar_33",
+   "name": "Bush Lis",
+   "type": "Avatar",
+   "rarity": "Common",
+   "url": "avatars/IS3_AV_COM_LIS.png"
+  },
+  {
+   "id": "avatar_34",
+   "name": "Epic Mike",
+   "type": "Avatar",
+   "rarity": "Epic",
+   "url": "avatars/IS3_AV_EPIC_MIKE.png"
+  },
+  {
+   "id": "avatar_35",
+   "name": "Charlie in a Box",
+   "type": "Avatar",
+   "rarity": "Rare",
+   "url": "avatars/IS3_AV_ESP_CHARLIE_Box.png"
+  },
+  {
+   "id": "avatar_36",
+   "name": "Ducky",
+   "type": "Avatar",
+   "rarity": "Rare",
+   "url": "avatars/JPA_AVATAR_DUCKY.png"
+  },
+  {
+   "id": "avatar_37",
+   "name": "Surprised J",
+   "type": "Avatar",
+   "rarity": "Epic",
+   "url": "avatars/JPA_AVATAR_J.png"
+  },
+  {
+   "id": "avatar_38",
+   "name": "Laundrophant",
+   "type": "Avatar",
+   "rarity": "Rare",
+   "url": "avatars/JPA_AVATAR_LAUNDROPHANT.png"
+  },
+  {
+   "id": "avatar_39",
+   "name": "Mr. Jones",
+   "type": "Avatar",
+   "rarity": "Common",
+   "url": "avatars/JPA_AVATAR_MR-JONEs.png"
+  },
+  {
+   "id": "avatar_40",
+   "name": "Mrs. Jones",
+   "type": "Avatar",
+   "rarity": "Common",
+   "url": "avatars/JPA_AVATAR_MSJONES.png"
+  },
+  {
+   "id": "avatar_41",
+   "name": "Rod in Suspenders",
+   "type": "Avatar",
+   "rarity": "Rare",
+   "url": "avatars/JPA_AVATAR_RODTIRAS.png"
+  },
+  {
+   "id": "avatar_42",
+   "name": "Mr. Meat with Cleaver",
+   "type": "Avatar",
+   "rarity": "Legendary",
+   "url": "avatars/KN_avatar_sub_sept.png"
+  },
+  {
+   "id": "avatar_43",
+   "name": "Halloween Mr. Meat",
+   "type": "Avatar",
+   "rarity": "Legendary",
+   "url": "avatars/KN_MM_Avatar_Halloween.png"
+  },
+  {
+   "id": "avatar_44",
+   "name": "Ice Demon",
+   "type": "Avatar",
+   "rarity": "Legendary",
+   "url": "avatars/KN_Rod_Avatar_Halloween.png"
+  },
+  {
+   "id": "avatar_45",
+   "name": "Friends",
+   "type": "Avatar",
+   "rarity": "Legendary",
+   "url": "avatars/KN_Subs_Nov_avatar.png"
+  },
+  {
+   "id": "avatar_46",
+   "name": "Sister Madeline",
+   "type": "Avatar",
+   "rarity": "Legendary",
+   "url": "avatars/KN_Subs_Oct_SM.png"
+  },
+  {
+   "id": "avatar_47",
+   "name": "Andrew",
+   "type": "Avatar",
+   "rarity": "Common",
+   "url": "avatars/KN-GUARDIA_ANDREW.png"
+  },
+  {
+   "id": "avatar_48",
+   "name": "Flashed Rod",
+   "type": "Avatar",
+   "rarity": "Epic",
+   "url": "avatars/KN-GUARDIA_EPIC%20ROD%20FLASH.png"
+  },
+  {
+   "id": "avatar_49",
+   "name": "Security Guard",
+   "type": "Avatar",
+   "rarity": "Rare",
+   "url": "avatars/KN-GUARDIA_GUARDIA.png"
+  },
+  {
+   "id": "avatar_50",
+   "name": "Guitarist",
+   "type": "Avatar",
+   "rarity": "Rare",
+   "url": "avatars/KN-GUARDIA_GUITARRISTA.png"
+  },
+  {
+   "id": "avatar_51",
+   "name": "J with Camera",
+   "type": "Avatar",
+   "rarity": "Common",
+   "url": "avatars/KN-GUARDIA_J.png"
+  },
+  {
+   "id": "avatar_52",
+   "name": "Lis with Newspaper",
+   "type": "Avatar",
+   "rarity": "Common",
+   "url": "avatars/KN-GUARDIA_LIS.png"
+  },
+  {
+   "id": "avatar_53",
+   "name": "Mr. Meat",
+   "type": "Avatar",
+   "rarity": "Epic",
+   "url": "avatars/MM1_Epic_MrMeat.png"
+  },
+  {
+   "id": "avatar_54",
+   "name": "Amelia Clark",
+   "type": "Avatar",
+   "rarity": "Common",
+   "url": "avatars/MM1_Normal_AmeliaClark.png"
+  },
+  {
+   "id": "avatar_55",
+   "name": "Piggy Rebecca",
+   "type": "Avatar",
+   "rarity": "Common",
+   "url": "avatars/MM1_Normal_PiggyRebecca.png"
+  },
+  {
+   "id": "avatar_56",
+   "name": "Pig No. 13",
+   "type": "Avatar",
+   "rarity": "Rare",
+   "url": "avatars/MM1_Special_Pig13.png"
+  },
+  {
+   "id": "bg_01",
+   "name": "Jonsons' House",
+   "type": "Background",
+   "rarity": "Common",
+   "url": "backgrounds/_0000_BG_Jonsons_full.jpg"
+  },
+  {
+   "id": "bg_02",
+   "name": "Green Squares",
+   "type": "Background",
+   "rarity": "Common",
+   "url": "backgrounds/_0001_BG_Kep_full.jpg"
+  },
+  {
+   "id": "bg_03",
+   "name": "Rod's Cabin",
+   "type": "Background",
+   "rarity": "Rare",
+   "url": "backgrounds/_0002_BG_ROD_cabana_full.jpg"
+  },
+  {
+   "id": "bg_04",
+   "name": "Treehouse",
+   "type": "Background",
+   "rarity": "Common",
+   "url": "backgrounds/_0003_BG_cabana_full.jpg"
+  },
+  {
+   "id": "bg_05",
+   "name": "Christmas Comic Shop",
+   "type": "Background",
+   "rarity": "Epic",
+   "url": "backgrounds/_0005_BG_ComicShop_Christmas_1_full.jpg"
+  },
+  {
+   "id": "bg_06",
+   "name": "Comic Shop",
+   "type": "Background",
+   "rarity": "Common",
+   "url": "backgrounds/_0006_BG_ComicShop_full.jpg"
+  },
+  {
+   "id": "bg_07",
+   "name": "Guard Room",
+   "type": "Background",
+   "rarity": "Rare",
+   "url": "backgrounds/_0007_BG_Guarda_1_full.jpg"
+  },
+  {
+   "id": "bg_08",
+   "name": "Cafe",
+   "type": "Background",
+   "rarity": "Common",
+   "url": "backgrounds/_0008_BG_Spokafe_1_full.jpg"
+  },
+  {
+   "id": "bg_09",
+   "name": "Guard's House",
+   "type": "Background",
+   "rarity": "Common",
+   "url": "backgrounds/_0009_BG_CasaGuarda_full.jpg"
+  },
+  {
+   "id": "bg_10",
+   "name": "Arcade",
+   "type": "Background",
+   "rarity": "Rare",
+   "url": "backgrounds/_0010_BG_Arcade_full.jpg"
+  },
+  {
+   "id": "bg_11",
+   "name": "Van Chase",
+   "type": "Background",
+   "rarity": "Epic",
+   "url": "backgrounds/_0011_BG_Van_Chase_full.jpg"
+  },
+  {
+   "id": "bg_12",
+   "name": "YouTuber Room",
+   "type": "Background",
+   "rarity": "Rare",
+   "url": "backgrounds/_0012_BG_YTRoom_full.jpg"
+  },
+  {
+   "id": "bg_13",
+   "name": "Sunset Street",
+   "type": "Background",
+   "rarity": "Common",
+   "url": "backgrounds/_0013_BG_Calle_full.jpg"
+  },
+  {
+   "id": "bg_14",
+   "name": "Night Park",
+   "type": "Background",
+   "rarity": "Rare",
+   "url": "backgrounds/_0015_BG_Parque_HJA_full.jpg"
+  },
+  {
+   "id": "bg_15",
+   "name": "Laundromat",
+   "type": "Background",
+   "rarity": "Common",
+   "url": "backgrounds/_0016_BG_lavanderia_full.jpg"
+  },
+  {
+   "id": "bg_16",
+   "name": "Classroom",
+   "type": "Background",
+   "rarity": "Common",
+   "url": "backgrounds/EN1_BG_Classrooms_full.jpg"
+  },
+  {
+   "id": "bg_17",
+   "name": "Mattress Store",
+   "type": "Background",
+   "rarity": "Common",
+   "url": "backgrounds/HDL_BG_MattressSale_full.jpg"
+  },
+  {
+   "id": "bg_18",
+   "name": "Subway",
+   "type": "Background",
+   "rarity": "Rare",
+   "url": "backgrounds/HDL_BG_Subway_full.jpg"
+  },
+  {
+   "id": "bg_19",
+   "name": "Old Tree",
+   "type": "Background",
+   "rarity": "Rare",
+   "url": "backgrounds/HDL_BG_Tree_full.jpg"
+  },
+  {
+   "id": "bg_20",
+   "name": "Cinema",
+   "type": "Background",
+   "rarity": "Common",
+   "url": "backgrounds/HVC_BG_Cine_full.jpg"
+  },
+  {
+   "id": "bg_21",
+   "name": "Crypt",
+   "type": "Background",
+   "rarity": "Epic",
+   "url": "backgrounds/HVC_BG_Cripta_full.jpg"
+  },
+  {
+   "id": "bg_22",
+   "name": "Highway",
+   "type": "Background",
+   "rarity": "Rare",
+   "url": "backgrounds/HVC_BG_Highway_full.jpg"
+  },
+  {
+   "id": "bg_23",
+   "name": "Halloween 2026",
+   "type": "Background",
+   "rarity": "Legendary",
+   "url": "backgrounds/KN_BG_Halloween2026_full.jpg"
+  },
+  {
+   "id": "bg_24",
+   "name": "Mr. Meat's House",
+   "type": "Background",
+   "rarity": "Epic",
+   "url": "backgrounds/MM1_BG_MrMeatHouse_full.jpg"
+  },
+  {
+   "id": "frame_01",
+   "name": "Blue Hands",
+   "type": "Frame",
+   "rarity": "Rare",
+   "url": "frames/EN1_MARCO_BlueHands.png"
+  },
+  {
+   "id": "frame_02",
+   "name": "School Blackboard",
+   "type": "Frame",
+   "rarity": "Common",
+   "url": "frames/EN1_MARCO_PunishmentBlackboard.png"
+  },
+  {
+   "id": "frame_03",
+   "name": "Neon December",
+   "type": "Frame",
+   "rarity": "Legendary",
+   "url": "frames/frame_sub_dec26.png"
+  },
+  {
+   "id": "frame_04",
+   "name": "Animal Puzzle",
+   "type": "Frame",
+   "rarity": "Rare",
+   "url": "frames/HDL_MARCO_AnimalPuzzle.png"
+  },
+  {
+   "id": "frame_05",
+   "name": "Caravan Window",
+   "type": "Frame",
+   "rarity": "Common",
+   "url": "frames/HDL_MARCO_CaravanWindow.png"
+  },
+  {
+   "id": "frame_06",
+   "name": "Mattress Store",
+   "type": "Frame",
+   "rarity": "Common",
+   "url": "frames/HDL_MARCO_MattressStore.png"
+  },
+  {
+   "id": "frame_07",
+   "name": "Crypt",
+   "type": "Frame",
+   "rarity": "Rare",
+   "url": "frames/HVC_MARCO_CRIPTA.png"
+  },
+  {
+   "id": "frame_08",
+   "name": "Fartonator",
+   "type": "Frame",
+   "rarity": "Epic",
+   "url": "frames/HVC_MARCO_FARTONATOR.png"
+  },
+  {
+   "id": "frame_09",
+   "name": "Flowers",
+   "type": "Frame",
+   "rarity": "Common",
+   "url": "frames/HVC_MARCO_FLORES.png"
+  },
+  {
+   "id": "frame_10",
+   "name": "Machine",
+   "type": "Frame",
+   "rarity": "Rare",
+   "url": "frames/HVC_MARCO_MAQUINA.png"
+  },
+  {
+   "id": "frame_11",
+   "name": "Mine",
+   "type": "Frame",
+   "rarity": "Common",
+   "url": "frames/HVC_MARCO_MINA.png"
+  },
+  {
+   "id": "frame_12",
+   "name": "Broken",
+   "type": "Frame",
+   "rarity": "Common",
+   "url": "frames/HVC_MARCO_ROTO.png"
+  },
+  {
+   "id": "frame_13",
+   "name": "Christmas",
+   "type": "Frame",
+   "rarity": "Rare",
+   "url": "frames/IS1_MARCO_CHRISTMAS.png"
+  },
+  {
+   "id": "frame_14",
+   "name": "Frost",
+   "type": "Frame",
+   "rarity": "Epic",
+   "url": "frames/IS1_MARCO_FROST.png"
+  },
+  {
+   "id": "frame_15",
+   "name": "Cage",
+   "type": "Frame",
+   "rarity": "Rare",
+   "url": "frames/IS1_MARCO_JAULA.png"
+  },
+  {
+   "id": "frame_16",
+   "name": "Van",
+   "type": "Frame",
+   "rarity": "Common",
+   "url": "frames/IS1_MARCO_VAN.png"
+  },
+  {
+   "id": "frame_17",
+   "name": "Window",
+   "type": "Frame",
+   "rarity": "Common",
+   "url": "frames/IS1_MARCO_WINDOW.png"
+  },
+  {
+   "id": "frame_18",
+   "name": "Bubbles",
+   "type": "Frame",
+   "rarity": "Rare",
+   "url": "frames/JPA_marco-burbujas.png"
+  },
+  {
+   "id": "frame_19",
+   "name": "Employee of the Year",
+   "type": "Frame",
+   "rarity": "Epic",
+   "url": "frames/JPA_marco-empleado.png"
+  },
+  {
+   "id": "frame_20",
+   "name": "Washing Machine",
+   "type": "Frame",
+   "rarity": "Common",
+   "url": "frames/JPA_MARCO-LAVADORA.png"
+  },
+  {
+   "id": "frame_21",
+   "name": "Stains",
+   "type": "Frame",
+   "rarity": "Common",
+   "url": "frames/JPA_marco-manchado-.png"
+  },
+  {
+   "id": "frame_22",
+   "name": "Riverfront Park",
+   "type": "Frame",
+   "rarity": "Rare",
+   "url": "frames/JPA_MARCO-PARK.png"
+  },
+  {
+   "id": "frame_23",
+   "name": "Sewer",
+   "type": "Frame",
+   "rarity": "Rare",
+   "url": "frames/JPA_marco-sewer.png"
+  },
+  {
+   "id": "frame_24",
+   "name": "Candies",
+   "type": "Frame",
+   "rarity": "Epic",
+   "url": "frames/KN_Candies_Frame_halloween.png"
+  },
+  {
+   "id": "frame_25",
+   "name": "September",
+   "type": "Frame",
+   "rarity": "Legendary",
+   "url": "frames/KN_frame_sub_sept.png"
+  },
+  {
+   "id": "frame_26",
+   "name": "November",
+   "type": "Frame",
+   "rarity": "Legendary",
+   "url": "frames/KN_Subs_Nov_frame.png"
+  },
+  {
+   "id": "frame_27",
+   "name": "October",
+   "type": "Frame",
+   "rarity": "Legendary",
+   "url": "frames/KN_Subs_Oct_frame.png"
+  },
+  {
+   "id": "frame_28",
+   "name": "Bones",
+   "type": "Frame",
+   "rarity": "Legendary",
+   "url": "frames/MARCO_SUB_BONES.png"
+  },
+  {
+   "id": "frame_29",
+   "name": "Permafrost",
+   "type": "Frame",
+   "rarity": "Legendary",
+   "url": "frames/MARCO_SUB_FROST.png"
+  },
+  {
+   "id": "frame_30",
+   "name": "Ice Prison",
+   "type": "Frame",
+   "rarity": "Legendary",
+   "url": "frames/MARCO_SUB_JAIL.png"
+  },
+  {
+   "id": "frame_31",
+   "name": "Wood",
+   "type": "Frame",
+   "rarity": "Legendary",
+   "url": "frames/MARCO_SUB_WOOD.png"
+  },
+  {
+   "id": "frame_32",
+   "name": "Arcade",
+   "type": "Frame",
+   "rarity": "Rare",
+   "url": "frames/Marcos%20ARCADE.png"
+  },
+  {
+   "id": "frame_33",
+   "name": "Cafeteria",
+   "type": "Frame",
+   "rarity": "Common",
+   "url": "frames/Marcos%20CAFETERIA.png"
+  },
+  {
+   "id": "frame_34",
+   "name": "Kitchen",
+   "type": "Frame",
+   "rarity": "Common",
+   "url": "frames/Marcos%20COCINA.png"
+  },
+  {
+   "id": "frame_35",
+   "name": "Cat",
+   "type": "Frame",
+   "rarity": "Rare",
+   "url": "frames/Marcos%20GATO.png"
+  },
+  {
+   "id": "frame_36",
+   "name": "Bird",
+   "type": "Frame",
+   "rarity": "Rare",
+   "url": "frames/Marcos%20PAJARO.png"
+  },
+  {
+   "id": "frame_37",
+   "name": "Polaroid",
+   "type": "Frame",
+   "rarity": "Common",
+   "url": "frames/MArcos%20POLAROID.png"
+  },
+  {
+   "id": "frame_38",
+   "name": "Spokafe",
+   "type": "Frame",
+   "rarity": "Common",
+   "url": "frames/Marcos%20SPOKAFE.png"
+  },
+  {
+   "id": "frame_39",
+   "name": "Bloody Mirror",
+   "type": "Frame",
+   "rarity": "Epic",
+   "url": "frames/MM1_MARCO_BloodyMirror.png"
+  }
+ ]
+}
